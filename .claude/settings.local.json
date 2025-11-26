@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(timeout:*)",
+      "Bash(npm run dev:*)",
+      "Bash(taskkill:*)",
+      "Bash(Remove-Item \"d:\\Projects\\Resturants\\oakhurst\\app\\globals.css\" -Force)",
+      "Bash(del /F \"d:\\Projects\\Resturants\\oakhurst\\app\\globals.css\")",
+      "Bash(powershell.exe:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
